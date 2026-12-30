@@ -67,4 +67,4 @@ no `hid descriptor` `-22` errors after the BPF program loads. A single early
 
 ## License
 
-GPL-2.0-only (see SPDX header in the BPF source).
+GPL-2.0-only — see [LICENSE](LICENSE) (and the SPDX header in the BPF source).
